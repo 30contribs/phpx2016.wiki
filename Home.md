@@ -1,4 +1,4 @@
-Welcome to the 30contribs/phpx2016 wiki!
+[Quero participar](http://bit.ly/30contribs-phpx)
 
 [Material de Apoio](https://github.com/30contribs/phpx2016/wiki/Material-de-apoio)
 
